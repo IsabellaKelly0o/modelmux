@@ -1,0 +1,37 @@
+{
+  "port": 8787,
+  "apiKey": "${MODELMUX_KEY}",
+
+  "providers": [
+    {
+      "name": "groq",
+      "type": "openai",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "apiKeys": ["${GROQ_API_KEY}"],
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "name": "openrouter",
+      "type": "openai",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "apiKeys": ["${OPENROUTER_API_KEY}"],
+      "model": "meta-llama/llama-3.3-70b-instruct"
+    },
+    {
+      "name": "gemini",
+      "type": "gemini",
+      "apiKeys": ["${GEMINI_API_KEY}"],
+      "model": "gemini-2.0-flash"
+    },
+    {
+      "name": "anthropic",
+      "type": "anthropic",
+      "apiKeys": ["${ANTHROPIC_API_KEY}"],
+      "model": "claude-3-5-haiku-latest"
+    }
+  ],
+
+  "routes": [
+    { "match": "*", "providers": ["groq", "openrouter", "gemini", "anthropic"] }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "modelmux",
+  "version": "0.1.0",
+  "description": "One OpenAI-compatible endpoint in front of every LLM provider — automatic fallback, multi-key load balancing, and live streaming translation across OpenAI, Anthropic, and Gemini.",
+  "type": "module",
+  "bin": {
+    "modelmux": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "config.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "llm",
+    "ai",
+    "gateway",
+    "proxy",
+    "openai",
+    "anthropic",
+    "claude",
+    "gemini",
+    "router",
+    "fallback",
+    "load-balancing",
+    "streaming"
+  ],
+  "license": "MIT"
+}

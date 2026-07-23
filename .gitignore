@@ -1,0 +1,5 @@
+node_modules/
+modelmux.config.json
+.env
+*.log
+.DS_Store
